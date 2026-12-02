@@ -1,0 +1,49 @@
+{
+  "name": "asd-ttyd-client",
+  "version": "0.0.3",
+  "description": "Moved to @viaalink/ttyd-client. This package only re-exports it.",
+  "type": "module",
+  "main": "./index.cjs",
+  "module": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./index.d.ts",
+        "default": "./index.js"
+      },
+      "require": {
+        "types": "./index.d.cts",
+        "default": "./index.cjs"
+      }
+    }
+  },
+  "files": [
+    "index.js",
+    "index.cjs",
+    "index.d.ts",
+    "index.d.cts",
+    "README.md",
+    "LICENSE"
+  ],
+  "dependencies": {
+    "@viaalink/ttyd-client": "^0.1.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "author": "Viaalink <info@viaalink.com> (https://viaalink.com)",
+  "license": "MIT",
+  "homepage": "https://www.npmjs.com/package/@viaalink/ttyd-client",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/viaalink/ASD-ttyd-client-node.git",
+    "directory": "legacy-package"
+  },
+  "bugs": {
+    "url": "https://github.com/viaalink/ASD-ttyd-client-node/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

@@ -1,29 +1,78 @@
 {
-  "name": "asd-ttyd-client",
-  "version": "0.0.2",
-  "description": "A Node.js client library for connecting to TTYD servers via WebSocket, enabling command execution and terminal output handling with support for authentication.",
-  "main": "lib/index.js",
+  "name": "@viaalink/ttyd-client",
+  "version": "0.1.0",
+  "description": "Headless Node.js TypeScript client for ttyd servers over WebSocket using the real ttyd binary protocol.",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "LICENSE",
+    "README.md",
+    "CHANGELOG.md"
+  ],
   "scripts": {
-    "test": "echo \\\"No tests specified\\\" && exit 0"
+    "build": "tsup",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit -p .",
+    "lint": "eslint src tests",
+    "format:check": "prettier --check src tests",
+    "format": "prettier --write src tests",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "ttyd",
+    "terminal",
+    "websocket",
+    "pty",
+    "headless",
+    "automation",
+    "viaalink"
+  ],
+  "author": "Viaalink <info@viaalink.com> (https://viaalink.com)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/kelvin-id/ASD-ttyd-client-npm.git"
+    "url": "git+https://github.com/viaalink/ASD-ttyd-client-node.git"
   },
-  "keywords": [
-    "ASD",
-    "TTYD",
-    "websocket",
-    "terminal",
-    "nodejs"
-  ],
-  "author": "Kelvin R. Wuite <asd@kelvin.id>",
-  "license": "MIT",
   "bugs": {
-    "url": "https://github.com/kelvin-id/ASD-ttyd-client-npm/issues"
+    "url": "https://github.com/viaalink/ASD-ttyd-client-node/issues"
   },
-  "homepage": "https://github.com/kelvin-id/ASD-ttyd-client-npm#readme",
+  "homepage": "https://viaalink.com",
   "dependencies": {
-    "ws": "^8.18.0"
+    "ws": "^8.23.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.24.0",
+    "@types/node": "^22.14.0",
+    "@types/ws": "^8.18.1",
+    "eslint": "^9.24.0",
+    "prettier": "^3.5.3",
+    "tsup": "^8.4.0",
+    "typescript": "^5.8.3",
+    "typescript-eslint": "^8.29.0",
+    "vitest": "^3.1.1"
   }
 }

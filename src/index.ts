@@ -1,0 +1,32 @@
+export {
+  ClientCommand,
+  ServerCommand,
+  decodeServerFrame,
+  encodeInitFrame,
+  encodeInputFrame,
+  encodeKey,
+  encodePauseFrame,
+  encodeResizeFrame,
+  encodeResumeFrame,
+  stripAnsi,
+  type ClientCommandCode,
+  type ServerCommandCode,
+  type ServerMessage,
+  type TtydInitPayload,
+} from './protocol.js';
+
+export {
+  TtydSession,
+  TtydSession as TtydClient,
+  buildBasicAuthHeader,
+  execViaTtyd,
+  exexViaTTYD,
+  fetchTtydToken,
+  resolveEndpoints,
+  type ExecViaTtydOptions,
+  type ExecuteOptions,
+  type ResolvedEndpoints,
+  type TtydCredentials,
+  type TtydSessionOptions,
+  type WaitForTextOptions,
+} from './client.js';
