@@ -1,8 +1,15 @@
 # @viaalink/ttyd-client
 
-Headless Node.js TypeScript client for [`ttyd`](https://github.com/tsl0922/ttyd) (and [`viaalink/ttyd-builds`](https://github.com/viaalink/ttyd-builds)) using the real `ttyd` WebSocket binary protocol.
+Run commands in a [`ttyd`](https://github.com/tsl0922/ttyd) terminal from Node.js, without a
+browser. Open a session, type into it, resize it, wait for text and collect output: useful in
+tests, CI scripts and automation. Works with any ttyd, including our verified builds in
+[`viaalink/ttyd-builds`](https://github.com/viaalink/ttyd-builds).
 
-> Replaces the deprecated `asd-ttyd-client` package.
+Maintained by [Viaalink](https://viaalink.com).
+
+> Formerly `asd-ttyd-client`. Same `exexViaTTYD` call: replace the package name in your
+> `package.json` and imports. The old name is deprecated and its last version (0.0.3) only
+> re-exports this package.
 
 ## Install
 

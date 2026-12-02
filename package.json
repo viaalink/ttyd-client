@@ -55,10 +55,10 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/viaalink/ASD-ttyd-client-node.git"
+    "url": "git+https://github.com/viaalink/ttyd-client.git"
   },
   "bugs": {
-    "url": "https://github.com/viaalink/ASD-ttyd-client-node/issues"
+    "url": "https://github.com/viaalink/ttyd-client/issues"
   },
   "homepage": "https://viaalink.com",
   "dependencies": {

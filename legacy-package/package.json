@@ -34,14 +34,14 @@
   },
   "author": "Viaalink <info@viaalink.com> (https://viaalink.com)",
   "license": "MIT",
-  "homepage": "https://www.npmjs.com/package/@viaalink/ttyd-client",
+  "homepage": "https://viaalink.com",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/viaalink/ASD-ttyd-client-node.git",
+    "url": "git+https://github.com/viaalink/ttyd-client.git",
     "directory": "legacy-package"
   },
   "bugs": {
-    "url": "https://github.com/viaalink/ASD-ttyd-client-node/issues"
+    "url": "https://github.com/viaalink/ttyd-client/issues"
   },
   "publishConfig": {
     "access": "public"

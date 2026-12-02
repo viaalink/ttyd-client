@@ -1,17 +1,30 @@
-# `asd-ttyd-client` (Deprecated)
+# Moved to `@viaalink/ttyd-client`
 
-This package has moved to **`@viaalink/ttyd-client`**.
+`asd-ttyd-client` is now
+[`@viaalink/ttyd-client`](https://www.npmjs.com/package/@viaalink/ttyd-client).
+New releases appear only there.
 
-Install the new package instead:
+## Switch
 
 ```bash
+npm uninstall asd-ttyd-client
 npm install @viaalink/ttyd-client
 ```
 
-## Release / Deprecation Note (for maintainer)
+Your existing call keeps working under the new name:
 
-Recommended npm deprecation message after publishing `asd-ttyd-client@0.0.3`:
-
-```bash
-npm deprecate "asd-ttyd-client@<=0.0.3" "Moved to @viaalink/ttyd-client. Please switch your dependency to @viaalink/ttyd-client."
+```js
+const { exexViaTTYD } = require('@viaalink/ttyd-client');
 ```
+
+The new package also adds a session API (`TtydSession`) for typing input, resizing,
+waiting for text and running commands in one open terminal. See its
+[README](https://github.com/viaalink/ttyd-client#readme).
+
+## Until you switch
+
+This last version (0.0.3) contains no code of its own: it re-exports
+`@viaalink/ttyd-client`, so `require('asd-ttyd-client')` still returns the
+`exexViaTTYD` function.
+
+Maintained by [Viaalink](https://viaalink.com). MIT licensed.
