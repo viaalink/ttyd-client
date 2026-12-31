@@ -62,7 +62,7 @@
   },
   "homepage": "https://viaalink.com",
   "dependencies": {
-    "ws": "^8.23.0"
+    "ws": "^8.23.4"
   },
   "devDependencies": {
     "@eslint/js": "^9.24.0",
